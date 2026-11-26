@@ -44,11 +44,11 @@ export function BottomNav() {
   
     return (
 
-        <div className='fixed bottom-0 left-0 right-0 z-50 md:hidden flex flex-col gap-2'>
-            <LogoutButton />
-            <nav className='[background:var(--primary-gradient)] text-white w-full'>
+        <div className='fixed bottom-0 left-0 right-0 z-50 md:hidden flex flex-row gap-2'>
+            <nav className='rounded-full [background:var(--primary-gradient)] text-white w-full mb-2 mx-1'>
                 <NavItems mobile />
             </nav>
+
         </div>
     )
 }

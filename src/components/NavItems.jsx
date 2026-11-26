@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation'
 import Link from 'next/link';
 import Image from 'next/image';
 import { navLinks } from '../config/navlinks';
+import LogoutButton from './LogOut';
 
 
 
@@ -19,7 +20,7 @@ export function NavItems({ mobile = false, collapsed = false }) {
       <ul       
       className={
         mobile
-          ? 'flex w-full justify-around px-2'
+          ? 'flex w-full justify-around px-2 items-center'
           : 'flex flex-col gap-5 py-4 px-1'
       }
       >
@@ -36,17 +37,17 @@ export function NavItems({ mobile = false, collapsed = false }) {
                   flex flex-row
                   items-center gap-1 
                   md:gap-3
-                  p-2 
+                  px-2.5 py-1.5 md:p-2
                   transition ease-in-out
                   text-sm font-semibold uppercase
                   ${mobile
-                    ? 'flex-1 justify-center mb-4'
+                    ? 'flex-1 justify-center items-center'
                     : 'w-full'}
                   ${
                     isActive
                       ? mobile
 
-                        ? 'text-(--primaryColor) bg-(--background) rounded-b-md'
+                        ? 'text-(--primaryColor) bg-(--background) rounded-full'
 
                         : 'text-(--primaryColor) bg-white rounded-sm'
                       : 'text-white hover:text-white hover:bg-white/20'
@@ -55,8 +56,8 @@ export function NavItems({ mobile = false, collapsed = false }) {
                 <Image
                   src={isActive? link.icon2 : link.icon1}
                   alt={link.label}
-                  width={30}
-                  height={30}
+                  width={24}
+                  height={24}
                 />
                 {(mobile ? isActive : !collapsed) && (
                   <span className='text-xs mt-1'>{link.label}</span>
@@ -66,7 +67,7 @@ export function NavItems({ mobile = false, collapsed = false }) {
             </li>);
 
         })}
-
+        {mobile ? <LogoutButton mobile/> : ''}
       </ul>
     </div>
   )

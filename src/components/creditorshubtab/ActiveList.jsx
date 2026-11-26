@@ -117,26 +117,26 @@ export default function ActiveList({debtors}) {
     if(!processeddata) return <div>No Debtors Exist</div>
 
     const renderRow = (d) => (
-        <li key={d.id} className='grid grid-cols-1 lg:grid-cols-[4fr_1fr] gap-2 lg:gap-6'>
-            <Link href={`/creditorshub/debtors/${d.id}`} className='flex flex-row items-center justify-between p-2 bg-(--primaryColor) text-white rounded-sm shadow-[4px_4px_4px_0px_rgba(0,0,0,0.75),-4px_-4px_4px_0px_rgba(255,255,255,0.75)]'>
-                <span className='px-1'>{d.name}</span>
-                <div className='px-4 py-1 w-36 rounded-sm bg-white text-black shadow-[inset_4px_4px_4px_0_rgba(0,0,0,0.75)]'>₱ {+Number(d.balance).toFixed(2)}</div>
+        <li key={d.id} className='flex flex-row gap-2 lg:gap-6'>
+            <Link href={`/creditorshub/debtors/${d.id}`} className='flex flex-row w-full items-center justify-between p-2 bg-(--primaryColor) text-white rounded-sm shadow-[4px_4px_4px_0px_rgba(0,0,0,0.75),-4px_-4px_4px_0px_rgba(255,255,255,0.75)]'>
+                <span className='px-1 text-sm 2xs:text-base'>{d.name}</span>
+                <div className='px-4 py-1 text-sm 2xs:text-base w-28 2xs:w-36 rounded-sm bg-white text-black shadow-[inset_4px_4px_4px_0_rgba(0,0,0,0.75)]'>₱ {+Number(d.balance).toFixed(2)}</div>
             </Link> 
-            <button onClick={() => handleTrash(d.id, d.balance)} className='flex gap-2 w-full p-2 bg-(--quarternaryColor) text-white items-center justify-center rounded-sm shadow-[4px_4px_4px_0px_rgba(0,0,0,0.75),-4px_-4px_4px_0px_rgba(255,255,255,0.75)]'>
+            <button onClick={() => handleTrash(d.id, d.balance)} className='flex gap-2 w-fit py-2 px-3 lg:px-10 bg-(--quarternaryColor) text-white items-center justify-center rounded-sm shadow-[4px_4px_4px_0px_rgba(0,0,0,0.75),-4px_-4px_4px_0px_rgba(255,255,255,0.75)]'>
                 <Image
                 src='/Icons/trashIconW.svg'
                 alt='restoreIcon'
                 width={30}
                 height={30}
                 />                           
-                Trash
+                <span className='hidden lg:block'>Trash</span>
             </button>
         </li>
     );
 
 
   return (
-    <div className='flex flex-col bg-white rounded-sm p-6 gap-12 min-h-[70vh]'>
+    <div className='flex flex-col bg-white rounded-sm p-4 xs:p-6 gap-12 min-h-[70vh]'>
         <div className='flex flex-col gap-6 items-center md:items-start'>
             <h4 className='text-(--primaryColor) font-medium md:whitespace-nowrap'>List of Active Debtors</h4>
             <ListControls

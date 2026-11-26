@@ -58,9 +58,11 @@ export default function NewDebtorForm({action}){
                         <input
                             type='text'
                             name='name'
-                            id='name'
+                            id='name'   
                             value={name}
                             onChange={e => setName(e.target.value)}
+                            minLength={2}
+                            maxLength={25}
                             placeholder='Juan De Luma'
                             required
                             className='w-full bg-(--background) rounded-sm border border-[#e0e0e0] py-3 px-6 text-base font-medium text-[#34373e]outline-none shadow-[inset_3px_3px_2px_0_rgba(0,0,0,0.25)]'
