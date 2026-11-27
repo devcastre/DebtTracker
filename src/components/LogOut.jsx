@@ -23,7 +23,7 @@ export default function LogoutButton({collapsed = false, mobile = false}) {
   return (
     <button
       onClick={handleLogout}
-      className={`flex justify-center italic p-2 text-sm font-bold text-white  bg-(--primaryColor) md:bg-transparent w-fit md:w-full m-2 md:m-0  shadow-[2px_2px_4px_0px_rgba(0,0,0,0.75)] md:shadow-none ${collapsed? 'border-0':'rounded-sm md:rounded-sm md:border-2 md:border-white md:hover:text-(--primaryColor) md:hover:bg-white'}`}
+      className={`flex justify-center italic p-2 text-sm font-bold text-white md:bg-transparent w-fit md:w-full m-2 md:m-0 md:shadow-none ${collapsed? 'border-0':'rounded-sm md:rounded-sm md:border-2 md:border-white md:hover:text-(--primaryColor) md:hover:bg-white'}`}
     >
       {mobile ? 
         (

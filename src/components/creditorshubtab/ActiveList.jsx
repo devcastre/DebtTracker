@@ -142,7 +142,7 @@ export default function ActiveList({debtors}) {
             <ListControls
                 search={search}
                 setSearch={setSearch}
-                sort={sort}
+                sort={sort} 
                 setSort={setSort}
                 sortOptions={sortoptions}
             />            

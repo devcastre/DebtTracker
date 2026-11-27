@@ -16,11 +16,11 @@ export function NavItems({ mobile = false, collapsed = false }) {
   const pathname = usePathname();
 
   return (
-    <div className='w-full h-full'>
+    <div className={mobile? 'rounded-full [background:var(--primary-gradient)] w-fit py-1 px-2 mb-2 mx-2' : 'w-full h-full'}>
       <ul       
       className={
         mobile
-          ? 'flex w-full justify-around px-2 items-center'
+          ? 'flex w-full gap-3 px-2 items-center'
           : 'flex flex-col gap-5 py-4 px-1'
       }
       >

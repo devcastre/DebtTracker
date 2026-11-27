@@ -11,7 +11,7 @@ export function Sidebar() {
 
     return (
 
-        <aside className={`[background:var(--primary-gradient)] h-screen text-white hidden md:flex flex-col gap-12 pt-6 pb-4 px-3 transition-all duration-300 ease-in-out ${collapsed ? 'w-20' : 'md:w-56 xl:w-72'}`}>
+        <aside className={`[background:var(--primary-gradient)] h-screen text-white hidden md:flex flex-col gap-12 pt-6 pb-4 px-3 transition-all duration-300 ease-in-out ${collapsed ? 'w-20' : 'md:w-52 xl:w-64'}`}>
             
             <h3 className={`text-white text-2xl mb-0 ${collapsed? 'self-center': 'self-start'}`}>{collapsed ? 'DB' : 'Debt Tracker'}</h3>
             
@@ -44,8 +44,8 @@ export function BottomNav() {
   
     return (
 
-        <div className='fixed bottom-0 left-0 right-0 z-50 md:hidden flex flex-row gap-2'>
-            <nav className='rounded-full [background:var(--primary-gradient)] text-white w-full mb-2 mx-1'>
+        <div className='fixed bottom-0 left-0 right-0 z-50 md:hidden'>
+            <nav className='text-white w-full flex justify-center'>
                 <NavItems mobile />
             </nav>
 
