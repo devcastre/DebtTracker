@@ -15,8 +15,8 @@ export default async function DebtorsProfilePage({params}) {
 
 
   return (
-    <main className='px-6 pt-6 pb-32 md:p-12 w-full flex flex-col gap-5 items-center'>       
-      <div className='w-full max-w-360'>
+    <main className='px-6 pt-6 pb-32 md:p-12 w-full flex flex-col items-center'>       
+      <div className='w-full max-w-6xl flex flex-col gap-5'>
         <div className='grid grid-cols-2 lg:grid-cols-3 xs:justify-between xs:gap-0 gap-5 my-4'>
           <button className='col-span-2 lg:col-span-1 justify-self-start flex items-start w-9 h-10'>
             <Link href={`/creditorshub`} className='text-(--primaryColor) drop-shadow-[2px_2px_0.5px_rgba(0,0,0,0.75)] font-bold text-4xl'>
@@ -91,7 +91,7 @@ export default async function DebtorsProfilePage({params}) {
             className='bg-green-700 text-base md:text-lg py-3 w-full rounded text-white flex flex-col 2xs:flex-row md:flex-wrap gap-2 items-center justify-center shadow-[4px_4px_4px_0px_rgba(0,0,0,0.75)]'
           >
             <Image
-              src='/Icons/whatsappIconb.svg'
+              src='/Icons/whatsappIconB.svg'
               alt='addIcon'
               width={30}
               height={30}

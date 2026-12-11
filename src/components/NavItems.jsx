@@ -35,23 +35,23 @@ export function NavItems({ mobile = false, collapsed = false }) {
                 className={`
                   relative
                   flex flex-row
-                  items-center gap-1 
-                  md:gap-3
+                  items-center
                   px-2.5 py-1.5 md:p-2
                   transition ease-in-out
                   text-sm font-semibold uppercase
                   ${mobile
                     ? 'flex-1 justify-center items-center'
                     : 'w-full'}
+                  ${collapsed
+                    ? 'justify-center'
+                    : 'justify-start'}
                   ${
                     isActive
                       ? mobile
-
-                        ? 'text-(--primaryColor) bg-(--background) rounded-full'
-
-                        : 'text-(--primaryColor) bg-white rounded-sm'
-                      : 'text-white hover:text-white hover:bg-white/20'
-              }`}
+                        ? 'text-(--primaryColor) bg-(--background) rounded-full gap-1'
+                        : 'text-(--primaryColor) bg-white rounded-sm gap-3'
+                      : 'text-white hover:text-white hover:bg-white/20 gap-3'
+                  }`}
               >
                 <Image
                   src={isActive? link.icon2 : link.icon1}
